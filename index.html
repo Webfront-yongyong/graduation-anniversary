@@ -180,6 +180,9 @@
         /* 图片懒加载占位 */
         img[data-src] { background: linear-gradient(110deg, #ececec 8%, #f5f5f5 18%, #ececec 33%); background-size: 200% 100%; animation: shimmer 1.5s linear infinite; }
         @keyframes shimmer { to { background-position-x: -200%; } }
+        /* 视频容器 */
+        .video-wrapper { position: relative; width: 100%; padding-bottom: 56.25%; margin-top: 12px; border-radius: 6px; overflow: hidden; background: #000; }
+        .video-wrapper iframe { position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: none; }
     </style>
 </head>
 <body>
@@ -268,7 +271,7 @@
             <div class="timeline-item"><div class="timeline-dot"></div><div class="timeline-content"><div class="timeline-date">2013年</div><div class="timeline-title">宿舍日常</div><div class="timeline-desc">一起上课、一起吃饭、一起打三国杀。食堂的包子、宿舍的泡面、深夜的代码，构成了最朴实的大学日常。</div><img class="timeline-photo" data-src="images/B1B7D2F7-0989-42DF-8D71-167581C93E2D_6D35929D-DE85-4789-9C48-43AAA7CEA737.jpeg" alt="食堂"></div></div>
             <div class="timeline-item"><div class="timeline-dot"></div><div class="timeline-content"><div class="timeline-date">2014年</div><div class="timeline-title">留言门上的梦想</div><div class="timeline-desc">"只要思想不滑坡，方法总比困难多！""生命不息，奋斗不止！"——宿舍门上那些稚嫩却真挚的文字，记录着我们的青春誓言。</div><img class="timeline-photo" data-src="images/99C05252-AE91-458C-8B5E-6AF2D20A3243_EAE1A9F4-F02F-4D07-A45C-C33057CA8A9B.jpeg" alt="留言门"></div></div>
             <div class="timeline-item"><div class="timeline-dot"></div><div class="timeline-content"><div class="timeline-date">2015年</div><div class="timeline-title">并肩前行</div><div class="timeline-desc">一起熬夜赶项目、一起准备考试、一起在操场上散步聊未来。那些并肩奋斗的日子，是最珍贵的财富。</div><img class="timeline-photo" data-src="images/5B775DB9-A4FA-4919-9100-341E1279F3DF_85693A72-C923-405A-8C68-D0BBD7D71448.jpeg" alt="三国杀"></div></div>
-            <div class="timeline-item"><div class="timeline-dot"></div><div class="timeline-content"><div class="timeline-date">2016年6月</div><div class="timeline-title">毕业典礼</div><div class="timeline-desc">穿上学士服，戴上方帽。在钟楼前抛起学位帽的那一刻，四年的青春定格成永恒。河北师范大学软件学院，2016届，毕业快乐！</div><img class="timeline-photo" data-src="images/23BA302E-7B1E-4193-8467-EC418E701AF1_D337377D-FA70-453F-87E3-497D9F97A8FE.jpeg" alt="毕业典礼"></div></div>
+            <div class="timeline-item"><div class="timeline-dot"></div><div class="timeline-content"><div class="timeline-date">2016年6月</div><div class="timeline-title">毕业典礼</div><div class="timeline-desc">穿上学士服，戴上方帽。在钟楼前抛起学位帽的那一刻，四年的青春定格成永恒。河北师范大学软件学院，2016届，毕业快乐！</div><div class="video-wrapper"><iframe src="https://player.youku.com/embed/XMTU5NDg4MTg2NA==" allowfullscreen></iframe></div></div></div>
             <div class="timeline-item"><div class="timeline-dot"></div><div class="timeline-content"><div class="timeline-date">2016-2026</div><div class="timeline-title">各自奔赴 · 十年</div><div class="timeline-desc">毕业后各奔东西，有人去了北京，有人留在石家庄，有人南下深圳。十年间，我们从青涩少年变成了各自领域的从业者。但那份兄弟情谊，从未改变。</div></div></div>
             <div class="timeline-item"><div class="timeline-dot"></div><div class="timeline-content"><div class="timeline-date">2023年10月</div><div class="timeline-title">重返校园</div><div class="timeline-desc">时隔七年，我们再次回到母校。在图书馆前的台阶上，当年的少年已经长大，有人已为人父。但不变的是那份友情，和对校园的思念。</div><img class="timeline-photo" data-src="images/2023-campus-reunion.jpeg" alt="2023返校"></div></div>
             <div class="timeline-item"><div class="timeline-dot"></div><div class="timeline-content"><div class="timeline-date">2026年</div><div class="timeline-title">十年之约</div><div class="timeline-desc">十年了，老同学。无论你身在何方，愿你一切安好。期待重逢的那一天，我们再一起回到那个熟悉的校园，回到4-318，回到那段最好的时光。</div><img class="timeline-photo" data-src="images/247D87E2-066B-48DA-8C03-603D3651B80A_2804AE95-9E12-4219-9B32-02CE1A3C2A13.jpeg" alt="校门"></div></div>
